@@ -15,11 +15,11 @@ Este repositorio contiene diferentes proyectos que he desarrollado utilizando te
 
 ## Proyectos
 
-### Proyecto 01
+### Proyecto 01 - Galeria
 
 - Descripción: Es un proyecto de Galeria donde se va documentando mi viaje por el mundo con titulo, imagenes(sliders) y descripcion.
 - Tecnologías: HTML, CSS y JavaScript, NodeJS, Rollup.js.
-- Ubicación: `proyectos/proyecto-01/`
+- Ubicación: `mi-portafolio/Proyectos/Galeria`
 
 ## Autor
 
